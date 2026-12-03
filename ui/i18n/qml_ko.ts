@@ -20832,8 +20832,8 @@ If a transaction with a lower nonce is pending, higher nonce transactions will r
         <translation>보안 콜드 월렛으로 안전하게</translation>
     </message>
     <message>
-        <source>Welcome to Status</source>
-        <translation>스테이터스에 오신 것을 환영합니다</translation>
+        <source>Welcome to Igor</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>The open-source, decentralised wallet and messenger</source>
@@ -20878,8 +20878,8 @@ If a transaction with a lower nonce is pending, higher nonce transactions will r
 <context>
     <name>main</name>
     <message>
-        <source>Status Desktop</source>
-        <translation>Status Desktop</translation>
+        <source>Igor</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Share logs or report a bug?</source>

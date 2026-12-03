@@ -90,7 +90,7 @@ Window {
     objectName: "mainWindow"
     color: Theme.palette.background
     title: {
-        Qt.application.displayName = d.macOSWindowed ? "" : qsTr("Status Desktop")
+        Qt.application.displayName = d.macOSWindowed ? "" : qsTr("Igor")
         return Qt.application.displayName
     }
 
@@ -261,7 +261,7 @@ Window {
         property: "displayName"
         value: d.macOSWindowed
                ? ""
-               : qsTr("Status Desktop")
+               : qsTr("Igor")
     }
 
     // Only set minimum width/height for desktop apps

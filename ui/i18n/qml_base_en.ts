@@ -20892,7 +20892,7 @@ If a transaction with a lower nonce is pending, higher nonce transactions will r
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Welcome to Status</source>
+        <source>Welcome to Igor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -20938,7 +20938,7 @@ If a transaction with a lower nonce is pending, higher nonce transactions will r
 <context>
     <name>main</name>
     <message>
-        <source>Status Desktop</source>
+        <source>Igor</source>
         <translation type="unfinished"></translation>
     </message>
     <message>

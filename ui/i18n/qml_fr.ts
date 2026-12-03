@@ -20921,8 +20921,8 @@ Si une transaction avec un nonce inférieur est en attente, les transactions ave
         <translation>Soyez en sécurité grâce à un cold wallet sécurisé</translation>
     </message>
     <message>
-        <source>Welcome to Status</source>
-        <translation>Bienvenue sur Status</translation>
+        <source>Welcome to Igor</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>The open-source, decentralised wallet and messenger</source>
@@ -20967,8 +20967,8 @@ Si une transaction avec un nonce inférieur est en attente, les transactions ave
 <context>
     <name>main</name>
     <message>
-        <source>Status Desktop</source>
-        <translation>Status Desktop</translation>
+        <source>Igor</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Share logs or report a bug?</source>

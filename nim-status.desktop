@@ -1,9 +1,9 @@
 [Desktop Entry]
 Type=Application
-Name=Status Desktop
+Name=Igor
 Exec=nim_status_client
 Icon=status
-Comment=Desktop client for the Status Network
+Comment=El mensajero de la casa
 Categories=Network;InstantMessaging;Chat;
 StartupNotify=true
-StartupWMClass=Status
+StartupWMClass=Igor

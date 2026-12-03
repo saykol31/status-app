@@ -1,8 +1,8 @@
 [Desktop Entry]
 Type=Application
-Name=Status Desktop
+Name=Igor
 Exec=status-desktop
 Icon=status
-Comment=Desktop client for the Status Network
+Comment=El mensajero de la casa
 Terminal=false
 Categories=Network;

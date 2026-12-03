@@ -432,7 +432,7 @@ SecureStorage::Status SecureStorage::setCredential(const QString &account, const
     const QByteArray serviceUtf8 = m_service.toUtf8();
     const QByteArray accountUtf8 = account.toUtf8();
     const QByteArray credentialUtf8 = credential.toUtf8();
-    const QByteArray label = QStringLiteral("Status Desktop (%1)").arg(account).toUtf8();
+    const QByteArray label = QStringLiteral("Igor (%1)").arg(account).toUtf8();
 
     // Capture by value: the worker may outlive this frame (see runBounded).
     const OpResult result = runBounded(StatusIndeterminate, account,

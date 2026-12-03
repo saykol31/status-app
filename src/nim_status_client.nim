@@ -332,11 +332,11 @@ proc mainProc() =
     QSslConfiguration.setDefaultConfiguration(defaultConfig)
 
   # static qApp setup
-  QCoreApplication.setApplicationName("Status Desktop")
-  QCoreApplication.setOrganizationName("Status")
-  QCoreApplication.setOrganizationDomain("status.app")
+  QCoreApplication.setApplicationName("Igor")
+  QCoreApplication.setOrganizationName("Penabarro")
+  QCoreApplication.setOrganizationDomain("penabarro.com")
   QCoreApplication.setApplicationVersion(APP_VERSION)
-  QGuiApplication.setDesktopFileName("nim-status")
+  QGuiApplication.setDesktopFileName("igor")
 
   let app = newQGuiApplication()
   singletonInstance.setApplication(app)

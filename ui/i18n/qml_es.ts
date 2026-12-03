@@ -20926,8 +20926,8 @@ Si una transacción con un nonce más bajo está pendiente, las transacciones co
         <translation>Mantente seguro con una billetera fría segura</translation>
     </message>
     <message>
-        <source>Welcome to Status</source>
-        <translation>Bienvenido a Status</translation>
+        <source>Welcome to Igor</source>
+        <translation>Bienvenido a Igor</translation>
     </message>
     <message>
         <source>The open-source, decentralised wallet and messenger</source>
@@ -20972,8 +20972,8 @@ Si una transacción con un nonce más bajo está pendiente, las transacciones co
 <context>
     <name>main</name>
     <message>
-        <source>Status Desktop</source>
-        <translation>Status Desktop</translation>
+        <source>Igor</source>
+        <translation>Igor</translation>
     </message>
     <message>
         <source>Share logs or report a bug?</source>

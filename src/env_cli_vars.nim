@@ -123,7 +123,7 @@ proc defaultDataDir*(): string =
           joinPath(homeDir, ".config")
         else:
           targetDir
-    return absolutePath(joinPath(parentDir, "Status"))
+    return absolutePath(joinPath(parentDir, "Igor"))
   except:
     echo "Error: Unable to determine home directory."
 

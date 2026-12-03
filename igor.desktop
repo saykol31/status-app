@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Igor
+Exec=nim_status_client
+Icon=status
+Comment=El mensajero de la casa
+Categories=Network;InstantMessaging;Chat;
+StartupNotify=true
+StartupWMClass=Igor

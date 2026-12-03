@@ -57,7 +57,7 @@ OnboardingPage {
         readonly property int maximumWidth: 400
     }
 
-    title: qsTr("Welcome to Status")
+    title: qsTr("Welcome to Igor")
 
     contentItem: GridLayout {
         rows: root.isPortrait ? 2 : 1

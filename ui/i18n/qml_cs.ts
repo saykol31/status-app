@@ -21017,8 +21017,8 @@ Pokud je ve frontě transakce s nižším nonce, transakce s vyšším nonce zů
         <translation>Zůstaňte v bezpečí s chladnou peněženkou</translation>
     </message>
     <message>
-        <source>Welcome to Status</source>
-        <translation>Vítejte ve Statusu</translation>
+        <source>Welcome to Igor</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>The open-source, decentralised wallet and messenger</source>
@@ -21063,8 +21063,8 @@ Pokud je ve frontě transakce s nižším nonce, transakce s vyšším nonce zů
 <context>
     <name>main</name>
     <message>
-        <source>Status Desktop</source>
-        <translation>Status Desktop</translation>
+        <source>Igor</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Share logs or report a bug?</source>
