@@ -975,6 +975,7 @@ QtObject {
     readonly property string waku_test: "waku.test"
     readonly property string status_prod: "status.prod"
     readonly property string status_staging: "status.staging"
+    readonly property string casa_penabarro: "casa.penabarro"
 
     readonly property int browserEthereumExplorerNone: 0
     readonly property int browserEthereumExplorerEtherscan: 1

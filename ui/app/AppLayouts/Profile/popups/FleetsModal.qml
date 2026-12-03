@@ -33,7 +33,7 @@ StatusDialog {
             objectName: "fleetSelectors"
 
             model: [Constants.waku_sandbox, Constants.waku_test, Constants.status_prod,
-                Constants.status_staging]
+                Constants.status_staging, Constants.casa_penabarro]
 
             FleetRadioSelector {
                 required property string modelData
